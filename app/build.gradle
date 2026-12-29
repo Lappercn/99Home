@@ -1,0 +1,21 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.changjiu.elderlauncher'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.changjiu.elderlauncher"
+        minSdk 26
+        targetSdk 34
+        versionCode 11
+        versionName "3.0.1"
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+}

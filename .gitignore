@@ -1,0 +1,37 @@
+# Android builds, IDE and machine-specific state
+.gradle/
+.idea/
+.vscode/
+*.iml
+local.properties
+gradle.properties
+**/build/
+/build_out/
+/dist/
+/release/
+/captures/
+*.apk
+*.idsig
+*.aab
+*.zip
+*.log
+
+# Signing material, private configuration and device captures
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+*.der
+*.properties
+.env*
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.mp4
+!/docs/download.png
+!/docs/guide.png
+Thumbs.db
+.DS_Store

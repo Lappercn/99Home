@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">长久老人桌面</string>
+    <string name="guard_service_label">长久桌面守护盾（防广告安装与悬浮回家键）</string>
+    <string name="guard_service_desc">开启后可为长辈自动拦截未知应用安装弹窗、跳过常见开屏广告、在误触流氓页面狂点时自动退回安全桌面，并在微信等外部应用中提供悬浮“回桌面”大按钮。本应用无联网权限，绝不收集任何隐私。</string>
+</resources>
