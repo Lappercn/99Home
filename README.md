@@ -1,10 +1,16 @@
-# 长久老人桌面
+# 长久老人桌面 · 99Home
 
-<a href="https://github.com/Lappercn/changjiu-elder-launcher/releases/latest/download/changjiu-elder-launcher.apk"><img src="docs/download.png" align="right" width="153" alt="用安卓手机扫码下载长久老人桌面 APK"></a>
+<a href="https://github.com/Lappercn/99Home/releases/latest/download/changjiu-elder-launcher.apk"><img src="docs/download.png" align="right" width="153" alt="用安卓手机扫码下载长久老人桌面 APK"></a>
 
-给习惯看照片找家人、不喜欢翻通讯录的长辈。**点家人照片就能打电话**，微信、相机等常用应用放在照片下方，底部是「电话」和「短信」。
+**想给谁打电话，就点谁的照片。**
 
-**[下载 Android 安装包（APK）](https://github.com/Lappercn/changjiu-elder-launcher/releases/latest/download/changjiu-elder-launcher.apk)**　·　[版本记录](https://github.com/Lappercn/changjiu-elder-launcher/releases)　·　[反馈问题](https://github.com/Lappercn/changjiu-elder-launcher/issues)
+对不识字的长辈来说，字放得再大，也很难从一串名字里找到家人。很多手机应用要先读懂菜单才能用，有些老人桌面又塞满了广告。原本只想打个电话，点错几下就不知道怎么回去了。
+
+做「长久老人桌面」，是想让长辈不必每次打电话都找人帮忙。家人先把熟悉的照片和号码配好，长辈认出照片里的脸，点一下就能拨号。**桌面本身没有广告，也不用注册。**
+
+99Home 取「久久」的寓意，希望隔得再远，家人也能常常通话。
+
+**[下载 Android 安装包（APK）](https://github.com/Lappercn/99Home/releases/latest/download/changjiu-elder-launcher.apk)**　·　[版本记录](https://github.com/Lappercn/99Home/releases)　·　[反馈问题](https://github.com/Lappercn/99Home/issues)
 
 Android 8.0 及以上 · v3.0.1 · 约 77 KB · 无需注册
 
@@ -13,6 +19,12 @@ Android 8.0 及以上 · v3.0.1 · 约 77 KB · 无需注册
 <br clear="right">
 
 ![初次设置示意图：长按设置进入子女设置，添加家人后，选择设为默认桌面。图中使用虚构头像。](docs/guide.png)
+
+## 先和长辈一起选照片
+
+先放最常联系的一两个人，选长辈一眼就能认出来的单人近照。只放两个人时，可以选「双人」布局，让照片尽量大。设置好后，问一句「想给我打电话，你会点哪里？」让长辈自己试一次。要是分不清，就一起换一张更熟悉的照片。
+
+电话和短信在桌面底部，微信、相机等常用应用可以放在照片下方。打开其他应用后，里面的内容和广告仍由各应用决定。
 
 ## 第一次使用
 
@@ -66,7 +78,7 @@ Android 8.0 及以上 · v3.0.1 · 约 77 KB · 无需注册
 
 v3.0.1 增加设置目录，按钮与长文字可换行，弹窗可滚动。屏幕较窄时，主屏日期和电量另起一行，方便保留系统大字模式。
 
-[固定下载 v3.0.1](https://github.com/Lappercn/changjiu-elder-launcher/releases/download/v3.0.1/changjiu-elder-launcher.apk) · [SHA-256 文件](https://github.com/Lappercn/changjiu-elder-launcher/releases/download/v3.0.1/SHA256SUMS.txt)
+[固定下载 v3.0.1](https://github.com/Lappercn/99Home/releases/download/v3.0.1/changjiu-elder-launcher.apk) · [SHA-256 文件](https://github.com/Lappercn/99Home/releases/download/v3.0.1/SHA256SUMS.txt)
 
 ~~~text
 v3.0.1 APK SHA-256
